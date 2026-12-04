@@ -1,9 +1,9 @@
 {
- "versionCode": 11,
- "versionName": "1.0.10",
- "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.0.10/SJ-Karaoke-1.0.10.apk",
- "sha256": "c5f055d635d28139d7780eaa3f41a240d05eef4a7bfa18d7dcb73513497c42ba",
- "size": 44051052,
- "notes_th": "แก้ปุ่มลบภาพพื้นหลัง / ลบ SoundFont / ล้างคิว ที่กดแล้วไม่ทำงาน",
- "notes_en": "Fixed delete buttons (backgrounds, SoundFonts, clear queue) not responding"
+ "versionCode": 12,
+ "versionName": "1.0.11",
+ "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.0.11/SJ-Karaoke-1.0.11.apk",
+ "sha256": "00d9d3bf31aed6cab97690bf5fdda40d4492cc77842fce0a3d1e8fb718f421a9",
+ "size": 48668039,
+ "notes_th": "ใหม่! เล่นวิดีโอคาราโอเกะ MP4 (Pro): ค้นหา จองคิวปนกับเพลง MIDI เปลี่ยนคีย์/Tempo ได้ เลือกเสียงข้างซ้าย/ขวาเพื่อปิดเสียงร้องนำ วางไฟล์ที่โฟลเดอร์ SJ-Karaoke/Video",
+ "notes_en": "New! MP4 karaoke videos (Pro): search, queue with MIDI songs, key/tempo, left/right channel to remove the guide vocal. Put files in SJ-Karaoke/Video"
 }
