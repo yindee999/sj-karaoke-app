@@ -1,9 +1,9 @@
 {
- "versionCode": 12,
- "versionName": "1.0.11",
- "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.0.11/SJ-Karaoke-1.0.11.apk",
- "sha256": "00d9d3bf31aed6cab97690bf5fdda40d4492cc77842fce0a3d1e8fb718f421a9",
- "size": 48668039,
- "notes_th": "ใหม่! เล่นวิดีโอคาราโอเกะ MP4 (Pro): ค้นหา จองคิวปนกับเพลง MIDI เปลี่ยนคีย์/Tempo ได้ เลือกเสียงข้างซ้าย/ขวาเพื่อปิดเสียงร้องนำ วางไฟล์ที่โฟลเดอร์ SJ-Karaoke/Video",
- "notes_en": "New! MP4 karaoke videos (Pro): search, queue with MIDI songs, key/tempo, left/right channel to remove the guide vocal. Put files in SJ-Karaoke/Video"
+ "versionCode": 13,
+ "versionName": "1.1.0",
+ "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.0/SJ-Karaoke-1.1.0.apk",
+ "sha256": "e304704c4172b960740b50582d0d0ff20004c78817f2991c9f4bc771e6be3cc5",
+ "size": 48688115,
+ "notes_th": "• พื้นหลังเนื้อเพลงเป็นวิดีโอได้ (เพิ่มจากแกลเลอรี หรือถ่ายใหม่ด้วยกล้อง)\n• กล้องสด เห็นหน้าคนร้องหลังเนื้อเพลง (กล้องหน้า/หลัง, 480p-1080p)\n• เปิดปิดแยกได้ทุกเครื่อง",
+ "notes_en": "• Video lyrics backgrounds (from gallery or record with the camera)\n• Live camera behind the lyrics (front/back, 480p-1080p)\n• On/off per device"
 }
