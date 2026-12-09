@@ -1,9 +1,9 @@
 {
- "versionCode": 14,
- "versionName": "1.1.1",
- "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.1/SJ-Karaoke-1.1.1.apk",
- "sha256": "076be746a19f206fd209df842c3d3673e15df45980f3fabf32ec463e95fb08da",
- "size": 48693027,
- "notes_th": "• 📡 ใช้มือถือเพื่อนเป็นกล้อง: เพื่อนลงแอป แล้วกด ตั้งค่า → เป็นกล้องให้เครื่องหลัก ภาพส่งตรงผ่าน WiFi มาเป็นพื้นหลังเนื้อเพลง\n• เปิดเป็นกล้องพร้อมกันได้หลายเครื่อง เครื่องหลักสลับเลือกได้\n• เครื่องเพื่อนใช้แอปฟรีได้ เครื่องหลักต้องเป็น Pro",
- "notes_en": "• 📡 A friend's phone as the camera: install the app, Settings → Camera for the main device, the picture goes over WiFi to the lyrics background\n• Several cameras at once, switch on the main device\n• The camera phone can be free; the main device needs Pro"
+ "versionCode": 16,
+ "versionName": "1.1.3",
+ "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.3/SJ-Karaoke-1.1.3.apk",
+ "sha256": "0979cd0a6980005974646291f32851834e90af898e0284269ad9c4d65994c958",
+ "size": 48698735,
+ "notes_th": "• 📺 จอที่สอง: มือถือ แท็บเล็ต หรือ PC ที่เข้าร่วมผ่าน WiFi เลือก 📷 กล้อง (ตามจอหลัก) ก็เห็นกล้องชุดเดียวกับจอหลัก ไม่ต้องลงแอป\n• ภาพส่งตรงจากมือถือกล้อง จอหลักแสดงเหมือนเดิม (สูงสุด 3 จอที่สองต่อกล้อง)\n• PC / แท็บเล็ตได้ภาพชัด · มือถือกล้องต้องอัปเป็น 1.1.3 ด้วย",
+ "notes_en": "• 📺 Second screens: a phone, tablet or PC that joined over WiFi picks 📷 Camera (as main screen) and sees the same cameras, no app needed\n• Straight from the camera phones; the main screen is unchanged (up to 3 second screens per camera)\n• PC / tablet get a sharper picture · camera phones need 1.1.3 too"
 }
