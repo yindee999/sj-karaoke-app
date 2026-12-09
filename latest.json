@@ -1,9 +1,9 @@
 {
- "versionCode": 13,
- "versionName": "1.1.0",
- "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.0/SJ-Karaoke-1.1.0.apk",
- "sha256": "e304704c4172b960740b50582d0d0ff20004c78817f2991c9f4bc771e6be3cc5",
- "size": 48688115,
- "notes_th": "• พื้นหลังเนื้อเพลงเป็นวิดีโอได้ (เพิ่มจากแกลเลอรี หรือถ่ายใหม่ด้วยกล้อง)\n• กล้องสด เห็นหน้าคนร้องหลังเนื้อเพลง (กล้องหน้า/หลัง, 480p-1080p)\n• เปิดปิดแยกได้ทุกเครื่อง",
- "notes_en": "• Video lyrics backgrounds (from gallery or record with the camera)\n• Live camera behind the lyrics (front/back, 480p-1080p)\n• On/off per device"
+ "versionCode": 14,
+ "versionName": "1.1.1",
+ "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.1/SJ-Karaoke-1.1.1.apk",
+ "sha256": "076be746a19f206fd209df842c3d3673e15df45980f3fabf32ec463e95fb08da",
+ "size": 48693027,
+ "notes_th": "• 📡 ใช้มือถือเพื่อนเป็นกล้อง: เพื่อนลงแอป แล้วกด ตั้งค่า → เป็นกล้องให้เครื่องหลัก ภาพส่งตรงผ่าน WiFi มาเป็นพื้นหลังเนื้อเพลง\n• เปิดเป็นกล้องพร้อมกันได้หลายเครื่อง เครื่องหลักสลับเลือกได้\n• เครื่องเพื่อนใช้แอปฟรีได้ เครื่องหลักต้องเป็น Pro",
+ "notes_en": "• 📡 A friend's phone as the camera: install the app, Settings → Camera for the main device, the picture goes over WiFi to the lyrics background\n• Several cameras at once, switch on the main device\n• The camera phone can be free; the main device needs Pro"
 }
