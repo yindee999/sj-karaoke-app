@@ -1,9 +1,9 @@
 {
- "versionCode": 18,
- "versionName": "1.1.5",
- "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.5/SJ-Karaoke-1.1.5.apk",
- "sha256": "bba5cfebe4798b1bdb03280156ab3ceab8bec9c663c84c4eab6184086a982748",
- "size": 48724491,
- "notes_th": "• นำเข้าเพลงและอัดคลิปลง microSD ได้\n• สลับชุดเพลงในเครื่อง / microSD (ใช้ชุดนี้)\n• รองรับชุดเพลง 200,000 เพลง (ncnmid.pak เกิน 4 GB)\n• เนื้อเพลงเต็มจอชิดด้านล่าง",
- "notes_en": "• Import songs and record clips to microSD\n• Switch between internal and microSD song sets\n• Song sets of 200,000 songs (ncnmid.pak over 4 GB)\n• Full-screen lyrics at the bottom"
+ "versionCode": 19,
+ "versionName": "1.1.6",
+ "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.6/SJ-Karaoke-1.1.6.apk",
+ "sha256": "41047e471914bde06dd14a340e8fc334a2393d3b62da4e69afd9a5a6501c40c5",
+ "size": 48727691,
+ "notes_th": "• 🎸 คอร์ดกีตาร์ตามจังหวะเพลง (คอร์ดตอนนี้ + คอร์ดถัดไป) เปลี่ยนตามคีย์\n• ตารางนิ้วกีตาร์ และ 🎹 คอร์ดคีย์บอร์ด (แตะตารางเพื่อสลับ)\n• เครื่องที่เข้าร่วมเปิดดูคอร์ดได้ ใช้แทนโน้ตเพลง",
+ "notes_en": "• 🎸 Guitar chords in time with the song (now + next), follow the key\n• Guitar finger charts and 🎹 keyboard chords (tap to switch)\n• Joined devices can show the chords too"
 }
