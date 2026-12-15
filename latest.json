@@ -1,9 +1,9 @@
 {
- "versionCode": 17,
- "versionName": "1.1.4",
- "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.4/SJ-Karaoke-1.1.4.apk",
- "sha256": "dc9291913e5cdc1e453dfcafcdb7a32f284f13ba88fe6cd8836bacfb25ccc90d",
- "size": 48722535,
- "notes_th": "• อัดคลิปการร้องเพลงในแอป (MP4) อัดทุกเพลงอัตโนมัติ + เสียงไมค์/USB\n• ทรานซิชันตอนสลับกล้องอัตโนมัติ (จางซ้อน · เลื่อน · ซูม · ม่านปาด · แฟลช)\n• เนื้อเพลงเต็มจอชิดด้านล่าง เห็นภาพพื้นหลังเต็มตา\n• ปุ่มบนจอเต็มซ่อนเองเมื่อไม่ใช้\n• รองรับ SJ-Karaoke PC (Windows)",
- "notes_en": "• Record singing clips in the app (MP4), every song automatically, with mic/USB audio\n• Transitions for automatic camera switching (fade, slide, zoom, wipe, flash)\n• Full-screen lyrics at the bottom so the background stays in view\n• Full-screen buttons hide when idle\n• Works with SJ-Karaoke PC (Windows)"
+ "versionCode": 18,
+ "versionName": "1.1.5",
+ "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.5/SJ-Karaoke-1.1.5.apk",
+ "sha256": "bba5cfebe4798b1bdb03280156ab3ceab8bec9c663c84c4eab6184086a982748",
+ "size": 48724491,
+ "notes_th": "• นำเข้าเพลงและอัดคลิปลง microSD ได้\n• สลับชุดเพลงในเครื่อง / microSD (ใช้ชุดนี้)\n• รองรับชุดเพลง 200,000 เพลง (ncnmid.pak เกิน 4 GB)\n• เนื้อเพลงเต็มจอชิดด้านล่าง",
+ "notes_en": "• Import songs and record clips to microSD\n• Switch between internal and microSD song sets\n• Song sets of 200,000 songs (ncnmid.pak over 4 GB)\n• Full-screen lyrics at the bottom"
 }
