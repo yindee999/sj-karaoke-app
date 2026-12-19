@@ -1,9 +1,9 @@
 {
- "versionCode": 19,
- "versionName": "1.1.6",
- "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.6/SJ-Karaoke-1.1.6.apk",
- "sha256": "41047e471914bde06dd14a340e8fc334a2393d3b62da4e69afd9a5a6501c40c5",
- "size": 48727691,
- "notes_th": "• 🎸 คอร์ดกีตาร์ตามจังหวะเพลง (คอร์ดตอนนี้ + คอร์ดถัดไป) เปลี่ยนตามคีย์\n• ตารางนิ้วกีตาร์ และ 🎹 คอร์ดคีย์บอร์ด (แตะตารางเพื่อสลับ)\n• เครื่องที่เข้าร่วมเปิดดูคอร์ดได้ ใช้แทนโน้ตเพลง",
- "notes_en": "• 🎸 Guitar chords in time with the song (now + next), follow the key\n• Guitar finger charts and 🎹 keyboard chords (tap to switch)\n• Joined devices can show the chords too"
+ "versionCode": 20,
+ "versionName": "1.1.7",
+ "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.7/SJ-Karaoke-1.1.7.apk",
+ "sha256": "3ba5c1562a48a539aad95559e0102e0061a9f5320a2eeb21c4cf8346431f3dfc",
+ "size": 48749019,
+ "notes_th": "• 🎤 ให้คะแนนการร้อง เทียบกับเมโลดี้นำ มีมาตรวัดสด จบเพลงขึ้นคะแนนพร้อมดาวและเสียงตามคะแนน\n• เปลี่ยนคีย์ / ร้องต่างอ็อกเทฟได้ · ใช้ไมค์ USB หรือไมค์ในเครื่อง\n• ปุ่มรายการเพลงมีสี ▶ เล่นเลย ย้ายไปขวาสุด กดพลาดยากขึ้น",
+ "notes_en": "• 🎤 Singing score against the melody guide, live meter, stars and a sound for every score\n• Key changes / other octaves OK · USB or built-in microphone\n• Coloured song buttons, ▶ Play now moved to the far right"
 }
