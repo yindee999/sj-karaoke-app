@@ -1,9 +1,9 @@
 {
- "versionCode": 20,
- "versionName": "1.1.7",
- "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.7/SJ-Karaoke-1.1.7.apk",
- "sha256": "3ba5c1562a48a539aad95559e0102e0061a9f5320a2eeb21c4cf8346431f3dfc",
- "size": 48749019,
- "notes_th": "• 🎤 ให้คะแนนการร้อง เทียบกับเมโลดี้นำ มีมาตรวัดสด จบเพลงขึ้นคะแนนพร้อมดาวและเสียงตามคะแนน\n• เปลี่ยนคีย์ / ร้องต่างอ็อกเทฟได้ · ใช้ไมค์ USB หรือไมค์ในเครื่อง\n• ปุ่มรายการเพลงมีสี ▶ เล่นเลย ย้ายไปขวาสุด กดพลาดยากขึ้น",
- "notes_en": "• 🎤 Singing score against the melody guide, live meter, stars and a sound for every score\n• Key changes / other octaves OK · USB or built-in microphone\n• Coloured song buttons, ▶ Play now moved to the far right"
+ "versionCode": 21,
+ "versionName": "1.1.8",
+ "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.8/SJ-Karaoke-1.1.8.apk",
+ "sha256": "29d77b4d2333462772f246af512d927f1169f31534c82641b13da49e438d7dfb",
+ "size": 49481868,
+ "notes_th": "• ขึ้นชื่อคนร้องคิวต่อไป + เตรียมตัว! นับถอยหลัง\n• กระดานคะแนนคืนนี้ จัดอันดับ\n• เส้นโน้ตบนจอ ร้องตรงเป็นสีเขียว\n• 🔒 ปิดแทร็กทุกเพลง · ภาพพื้นหลังใหม่ 5 ภาพ · ปุ่มอัดคลิปสีแดง",
+ "notes_en": "• Next singer on screen + get-ready countdown\n• Tonight's leaderboard\n• Note lane: green when on pitch\n• 🔒 Keep a track off in every song · 5 new backgrounds · red record button"
 }
