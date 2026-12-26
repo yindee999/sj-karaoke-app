@@ -1,9 +1,9 @@
 {
- "versionCode": 21,
- "versionName": "1.1.8",
- "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v1.1.8/SJ-Karaoke-1.1.8.apk",
- "sha256": "29d77b4d2333462772f246af512d927f1169f31534c82641b13da49e438d7dfb",
- "size": 49481868,
- "notes_th": "• ขึ้นชื่อคนร้องคิวต่อไป + เตรียมตัว! นับถอยหลัง\n• กระดานคะแนนคืนนี้ จัดอันดับ\n• เส้นโน้ตบนจอ ร้องตรงเป็นสีเขียว\n• 🔒 ปิดแทร็กทุกเพลง · ภาพพื้นหลังใหม่ 5 ภาพ · ปุ่มอัดคลิปสีแดง",
- "notes_en": "• Next singer on screen + get-ready countdown\n• Tonight's leaderboard\n• Note lane: green when on pitch\n• 🔒 Keep a track off in every song · 5 new backgrounds · red record button"
+ "versionCode": 22,
+ "versionName": "2.0.0",
+ "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v2.0.0/SJ-Karaoke-2.0.0.apk",
+ "sha256": "e114bb330ae946c2e86f7e2141ec2a863f31cef173807edfe57fa94a6ee9bc56",
+ "size": 49551896,
+ "notes_th": "• 🔊 SFX ของฉัน: ใส่เสียง .wav เป็นปุ่มเองได้ 40 ปุ่ม\n• 🎙 อัดเสียงเชียร์จากไมค์ แก้ชื่อ / ลบในแอป\n• 🏆 ใช้ .wav แทนเสียงในตัวและเสียงตอนขึ้นคะแนน\n• 🥁 SoundFont กลองแยก + ชุดกลอง 11 ชุด",
+ "notes_en": "• My SFX: your own .wav sounds as buttons (up to 40)\n• Record cheers from the mic, rename / delete in the app\n• .wav files can replace built-in effects and the score sounds\n• Separate drum SoundFont + 11 drum kits"
 }
