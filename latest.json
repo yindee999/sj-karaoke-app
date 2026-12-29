@@ -1,9 +1,9 @@
 {
- "versionCode": 22,
- "versionName": "2.0.0",
- "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v2.0.0/SJ-Karaoke-2.0.0.apk",
- "sha256": "e114bb330ae946c2e86f7e2141ec2a863f31cef173807edfe57fa94a6ee9bc56",
- "size": 49551896,
- "notes_th": "• 🔊 SFX ของฉัน: ใส่เสียง .wav เป็นปุ่มเองได้ 40 ปุ่ม\n• 🎙 อัดเสียงเชียร์จากไมค์ แก้ชื่อ / ลบในแอป\n• 🏆 ใช้ .wav แทนเสียงในตัวและเสียงตอนขึ้นคะแนน\n• 🥁 SoundFont กลองแยก + ชุดกลอง 11 ชุด",
- "notes_en": "• My SFX: your own .wav sounds as buttons (up to 40)\n• Record cheers from the mic, rename / delete in the app\n• .wav files can replace built-in effects and the score sounds\n• Separate drum SoundFont + 11 drum kits"
+ "versionCode": 23,
+ "versionName": "2.0.1",
+ "apk": "https://github.com/yindee999/sj-karaoke-app/releases/download/v2.0.1/SJ-Karaoke-2.0.1.apk",
+ "sha256": "a1ef7d128d0b3ce68d9fc39cc1842c6c04273669cfde5dd166c28ac7b0753d18",
+ "size": 49553432,
+ "notes_th": "• ⏯ ลากแถบเวลาเพื่อเลื่อนตำแหน่งเพลงได้\n• 🔁 เล่นวนเฉพาะช่วง: กด A ที่จุดเริ่ม B ที่จุดจบ",
+ "notes_en": "• Drag the time bar to move in the song\n• Loop a part: A at the start, B at the end"
 }
